@@ -1,0 +1,65 @@
+
+========================================
+       STUDENT MANAGEMENT SYSTEM
+========================================
+
+----------------------------------------
+1. Add student       2. Display all
+3. Search by ID      4. Update student
+5. Delete student    0. Exit
+----------------------------------------
+Choose an option: Student ID: Name: Course: Marks (0-100): Student added successfully.
+
+----------------------------------------
+1. Add student       2. Display all
+3. Search by ID      4. Update student
+5. Delete student    0. Exit
+----------------------------------------
+Choose an option: Student ID: A student with ID 101 already exists.
+
+----------------------------------------
+1. Add student       2. Display all
+3. Search by ID      4. Update student
+5. Delete student    0. Exit
+----------------------------------------
+Choose an option: Student ID: Name: Course: Marks (0-100): Marks must be a number from 0 to 100.
+Marks (0-100): Student added successfully.
+
+----------------------------------------
+1. Add student       2. Display all
+3. Search by ID      4. Update student
+5. Delete student    0. Exit
+----------------------------------------
+Choose an option: Enter student ID: ID       NAME                     COURSE              MARKS
+----------------------------------------------------------
+101      Asha Sharma              Computer Science    88.50
+
+----------------------------------------
+1. Add student       2. Display all
+3. Search by ID      4. Update student
+5. Delete student    0. Exit
+----------------------------------------
+Choose an option: Enter student ID to update: Enter the updated information.
+Name: Course: Marks (0-100): Student updated successfully.
+
+----------------------------------------
+1. Add student       2. Display all
+3. Search by ID      4. Update student
+5. Delete student    0. Exit
+----------------------------------------
+Choose an option: Enter student ID to delete: Student deleted successfully.
+
+----------------------------------------
+1. Add student       2. Display all
+3. Search by ID      4. Update student
+5. Delete student    0. Exit
+----------------------------------------
+Choose an option: Enter student ID: Student not found.
+
+----------------------------------------
+1. Add student       2. Display all
+3. Search by ID      4. Update student
+5. Delete student    0. Exit
+----------------------------------------
+Choose an option: Enter a valid whole number.
+Choose an option: Goodbye!
